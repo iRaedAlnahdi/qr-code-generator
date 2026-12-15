@@ -10,7 +10,7 @@ A simple and clean Python app to create QR codes.
 - Dark and modern user interface
 
 ### Download for Windows
- [Download Windows Version ](https://github.com/Raed-1/qr-code-generator/releases/download/v1.0/Windows-App.zip)
+ [Download Windows Version ](https://github.com/iRaedAlnahdi/qr-code-generator/releases/download/v1.0/Windows-App.zip)
 
 ## Requirements
 - Python 3.8+
